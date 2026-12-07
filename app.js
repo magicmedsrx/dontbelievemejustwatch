@@ -188,7 +188,8 @@
       "aria-label": label
     }, [
       video,
-      el("div", { class: "intro-actions" }, [unmute, skip])
+      el("div", { class: "intro-actions" }, [unmute, skip]),
+      el("p", { class: "intro-hint", text: "Turn the phone sideways for a larger picture." })
     ]);
 
     let left = false;

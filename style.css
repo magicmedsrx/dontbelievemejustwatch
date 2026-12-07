@@ -320,32 +320,34 @@ body.intro-open {
   inset: 0;
   z-index: 40;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   background: #140c18;
-  padding:
-    calc(12px + env(safe-area-inset-top))
-    calc(12px + env(safe-area-inset-right))
-    calc(12px + env(safe-area-inset-bottom))
-    calc(12px + env(safe-area-inset-left));
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  overflow: auto;
 }
 
 .intro-video {
   display: block;
-  width: min(100%, 1100px);
-  max-height: calc(100dvh - 1.5rem);
+  flex: 0 0 auto;
+  width: min(100%, calc((100dvh - 9.5rem) * 16 / 9));
+  max-width: 100%;
   height: auto;
-  background: #140c18;
+  aspect-ratio: 16 / 9;
+  background: #000;
   object-fit: contain;
 }
 
 .intro-actions {
-  position: absolute;
-  top: calc(12px + env(safe-area-inset-top));
-  right: calc(12px + env(safe-area-inset-right));
   display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 8px;
-  z-index: 2;
+  width: 100%;
+  margin: 0;
+  padding: 12px 12px 0;
 }
 
 .intro .skip,
@@ -354,17 +356,22 @@ body.intro-open {
   min-width: 5.5rem;
   padding: 8px 18px;
   font-size: 1.05rem;
-  box-shadow: 0 2px 10px #000a;
 }
 
+.intro-hint,
 .intro-note {
-  position: absolute;
-  left: 16px;
-  right: 16px;
-  bottom: calc(16px + env(safe-area-inset-bottom));
   margin: 0;
+  padding: 10px 16px 0;
   text-align: center;
-  color: #fff4df;
+  color: #f3dcad;
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+@media (orientation: landscape), (min-width: 800px) {
+  .intro-hint {
+    display: none;
+  }
 }
 
 button {
@@ -380,25 +387,6 @@ button {
 
 button:hover {
   background: var(--button-hover);
-}
-
-.sound,
-.play-fallback {
-  position: absolute;
-  pointer-events: auto;
-  box-shadow: 0 1px 5px #0008;
-}
-
-.sound {
-  top: 10px;
-  right: 10px;
-}
-
-.play-fallback {
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  min-width: 5.5rem;
 }
 
 .back {
