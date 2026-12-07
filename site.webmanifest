@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Don't Believe Me, Just Watch",
+  "short_name": "Just Watch",
+  "description": "Short animated scripture films. Illustrated Bible pages brought to life, with World English Bible subtitles.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#e2c49c",
+  "theme_color": "#b88b53",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
