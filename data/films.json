@@ -1,5 +1,5 @@
 {
-  "note": "Volume title films: set video (and poster) to a path in this site, such as /assets/video/example.mp4. Leave video empty and the volume shows its cover instead. Chapter films: add chapters[bookId][chapter] as a URL hosted somewhere else, or as {\"video\": \"https://…\", \"poster\": \"https://…\"}. An empty string, or no entry, stays “coming soon”. Book ids are in data/bible.json. Do not commit chapter film files.",
+  "note": "Volume title films: set video (and poster) to a path in this site, such as /assets/video/example.mp4. The home page always shows the cover. A title film plays only after that volume is tapped, then the contents open. Leave video empty and the tap opens the contents directly. Chapter films: add chapters[bookId][chapter] as a URL hosted somewhere else, or as {\"video\": \"https://…\", \"poster\": \"https://…\"}. An empty string, or no entry, stays “coming soon”. Book ids are in data/bible.json. Do not commit chapter film files.",
   "volumes": {
     "the-law": {
       "video": "",

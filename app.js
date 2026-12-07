@@ -127,199 +127,143 @@
     return null;
   }
 
-  const titleVideos = [];
-
-  function syncSound(video) {
-    const button = video._soundButton;
-    if (!button) return;
-    const on = !video.muted;
-    button.textContent = on ? "Mute" : "Unmute";
-    button.setAttribute("aria-pressed", on ? "true" : "false");
-    const name = video.getAttribute("aria-label") || "Title film";
-    button.setAttribute("aria-label", (on ? "Mute " : "Unmute ") + name);
-  }
-
-  function showPlay(video) {
-    if (video._playButton) video._playButton.hidden = false;
-  }
-
-  function hidePlay(video) {
-    if (video._playButton) video._playButton.hidden = true;
-  }
-
-  function tryPlay(video) {
-    if (!video._wantPlay || document.hidden || !video._inView) return;
-    video.preload = "auto";
-    const pending = video.play();
-    if (pending && typeof pending.then === "function") {
-      pending.then(function () { hidePlay(video); }).catch(function () { showPlay(video); });
+  function coverArt(volume, alt) {
+    if (volume.cover) {
+      return el("img", {
+        class: "cover-img",
+        src: volume.cover,
+        alt: alt,
+        width: "1024",
+        height: "1536"
+      });
     }
+    return el("div", { class: "title-card" }, [
+      el("p", { class: "title-card-kicker", text: "Don't Believe Me, Just Watch" }),
+      el("p", { class: "title-card-name", text: volume.title })
+    ]);
   }
 
-  function pauseTitle(video) {
-    video.pause();
+  function mountCover(host, volume, caption) {
+    host.append(coverArt(volume, "Front cover of " + volume.title));
+    if (caption) host.append(el("p", { class: "caption", text: caption }));
   }
 
-  let observer;
+  let introOpen = false;
 
-  function observeTitle(video) {
-    if (!observer) {
-      observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          const video = entry.target;
-          const ratio = entry.intersectionRatio;
-          if (ratio > 0.05) video.preload = "auto";
-          video._inView = ratio >= 0.6;
-          if (video._inView) tryPlay(video);
-          else pauseTitle(video);
-        });
-      }, { threshold: [0, 0.05, 0.6, 1] });
-    }
-    observer.observe(video);
-    titleVideos.push(video);
-  }
-
-  document.addEventListener("visibilitychange", function () {
-    titleVideos.forEach(function (video) {
-      if (document.hidden) pauseTitle(video);
-      else tryPlay(video);
-    });
-  });
-
-  function mountTitleVideo(host, film, label) {
+  function openIntro(volume, film) {
+    if (introOpen) return;
+    introOpen = true;
+    const label = volume.title + " title film";
     const video = el("video", {
-      class: "title-video",
+      class: "intro-video",
       poster: film.poster || null,
-      preload: "none",
-      muted: true,
-      loop: true,
+      preload: "auto",
       playsinline: true,
       "webkit-playsinline": true,
       width: "1280",
       height: "720",
       "aria-label": label
     });
-    video.muted = true;
-    video.defaultMuted = true;
-    video.loop = true;
     video.playsInline = true;
+    video.muted = false;
     video.src = film.video;
     video.append(document.createTextNode("Your browser cannot play this film."));
 
-    const play = el("button", {
-      class: "play-fallback",
+    const unmute = el("button", {
+      class: "unmute",
       type: "button",
-      text: "Play",
+      text: "Unmute",
       hidden: true,
-      "aria-label": "Play " + label
+      "aria-label": "Unmute " + label
     });
-    const sound = el("button", {
-      class: "sound",
+    const skip = el("button", {
+      class: "skip",
       type: "button",
-      text: "Unmute"
+      text: "Skip"
     });
-    video._playButton = play;
-    video._soundButton = sound;
-    video._wantPlay = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    video._inView = false;
-    if (!video._wantPlay) showPlay(video);
-    syncSound(video);
+    const overlay = el("div", {
+      class: "intro",
+      role: "dialog",
+      "aria-modal": "true",
+      "aria-label": label
+    }, [
+      video,
+      el("div", { class: "intro-actions" }, [unmute, skip])
+    ]);
 
-    play.addEventListener("click", function () {
-      video._wantPlay = true;
-      tryPlay(video);
-    });
-    sound.addEventListener("click", function () {
-      const unmute = video.muted;
-      if (unmute) {
-        titleVideos.forEach(function (other) {
-          if (other !== video) {
-            other.muted = true;
-            syncSound(other);
-          }
+    let left = false;
+    function goToContents() {
+      if (left) return;
+      left = true;
+      video.pause();
+      document.removeEventListener("keydown", onKey);
+      window.location.assign(volumeHref(volume.id));
+    }
+    function onKey(event) {
+      if (event.key === "Escape") goToContents();
+    }
+
+    skip.addEventListener("click", goToContents);
+    video.addEventListener("ended", goToContents);
+    unmute.addEventListener("click", function () {
+      video.muted = false;
+      unmute.hidden = true;
+      const pending = video.play();
+      if (pending && pending.catch) {
+        pending.catch(function () {
+          video.muted = true;
+          unmute.hidden = false;
         });
       }
-      video.muted = !unmute;
-      video._wantPlay = true;
-      syncSound(video);
-      tryPlay(video);
     });
-    video.addEventListener("ended", function () {
-      if (video._wantPlay) tryPlay(video);
+    video.addEventListener("error", function () {
+      const note = el("p", { class: "intro-note", text: "This title film could not be loaded." });
+      overlay.insertBefore(note, overlay.querySelector(".intro-actions"));
     });
 
-    const controls = el("div", { class: "media-controls" }, [play, sound]);
-    host.append(video, controls);
-    observeTitle(video);
-    return video;
-  }
+    document.body.classList.add("intro-open");
+    document.body.append(overlay);
+    document.addEventListener("keydown", onKey);
 
-  function mountCover(host, volume) {
-    if (volume.cover) {
-      host.append(el("img", {
-        class: "cover-img",
-        src: volume.cover,
-        alt: "Front cover of " + volume.title,
-        width: "1024",
-        height: "1536"
-      }));
-    } else {
-      host.append(el("div", { class: "title-card" }, [
-        el("p", { class: "title-card-kicker", text: "Don't Believe Me, Just Watch" }),
-        el("p", { class: "title-card-name", text: volume.title })
-      ]));
+    function playMuted() {
+      video.muted = true;
+      unmute.hidden = false;
+      const retry = video.play();
+      if (retry && retry.catch) retry.catch(function () {});
     }
-    host.append(el("p", { class: "caption", text: "Title film coming soon" }));
-  }
 
-  function mountVolumeMedia(host, volume, films) {
-    const film = volumeFilm(films, volume.id);
-    if (film) {
-      mountTitleVideo(host, film, volume.title + " title film");
-      const video = host.querySelector("video");
-      if (video) {
-        video.addEventListener("error", function () {
-          const card = host.closest(".volume");
-          if (card) {
-            card.classList.remove("has-video");
-            card.classList.add("has-cover");
-          }
-          host.replaceChildren();
-          mountCover(host, volume);
-          const caption = host.querySelector(".caption");
-          if (caption) caption.textContent = "This title film could not be loaded";
-        });
-      }
-      return;
+    const started = video.play();
+    if (started && started.catch) {
+      started.catch(function () { playMuted(); });
     }
-    mountCover(host, volume);
+    skip.focus();
   }
 
   function renderHome(bible, films) {
     const root = document.getElementById("volumes");
     if (!root) return;
-    const cards = bible.volumes.map(function (volume) {
+    root.classList.add("volumes");
+    const tiles = bible.volumes.map(function (volume) {
       const film = volumeFilm(films, volume.id);
-      const media = el("div", { class: "volume-media" });
-      const card = el("article", {
-        class: "volume " + (film ? "has-video" : "has-cover"),
+      const tile = el("a", {
+        class: "volume-tile",
+        href: volumeHref(volume.id),
         id: volume.id
       }, [
-        media,
-        el("h2", {}, [
-          el("a", { href: volumeHref(volume.id) }, [
-            document.createTextNode(volume.title),
-            el("span", { class: "visually-hidden", text: ". Open this volume." })
-          ])
-        ]),
-        el("p", { class: "range", text: rangeLabel(volume) }),
-        el("p", { class: "count", text: countLabel(volume) }),
-        el("span", { class: "open-label", "aria-hidden": "true", text: "Open this volume" })
+        coverArt(volume, ""),
+        el("span", { class: "tile-title", text: volume.title })
       ]);
-      mountVolumeMedia(media, volume, films);
-      return card;
+      if (film) {
+        tile.addEventListener("click", function (event) {
+          if (event.defaultPrevented || event.button !== 0) return;
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          openIntro(volume, film);
+        });
+      }
+      return tile;
     });
-    root.replaceChildren.apply(root, cards);
+    root.replaceChildren.apply(root, tiles);
   }
 
   function renderBook(volume, book, films) {
@@ -366,7 +310,10 @@
       }
       return;
     }
-    if (media) mountVolumeMedia(media, volume, films);
+    if (media) {
+      const film = volumeFilm(films, volume.id);
+      mountCover(media, volume, film ? "" : "Title film coming soon");
+    }
     if (!toc) return;
     if (loading) loading.remove();
     toc.append(el("p", {
