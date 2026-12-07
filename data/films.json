@@ -1,0 +1,30 @@
+{
+  "note": "Volume title films: set video (and poster) to a path in this site, such as /assets/video/example.mp4. The home page always shows the cover. A title film plays only after that volume is tapped, then the contents open. Leave video empty and the tap opens the contents directly. Chapter films: add chapters[bookId][chapter] as a URL hosted somewhere else, or as {\"video\": \"https://…\", \"poster\": \"https://…\"}. An empty string, or no entry, stays “coming soon”. Book ids are in data/bible.json. Do not commit chapter film files.",
+  "volumes": {
+    "the-law": {
+      "video": "",
+      "poster": ""
+    },
+    "history": {
+      "video": "",
+      "poster": ""
+    },
+    "wisdom-and-poetry": {
+      "video": "",
+      "poster": ""
+    },
+    "the-prophets": {
+      "video": "",
+      "poster": ""
+    },
+    "gospels-and-acts": {
+      "video": "/assets/video/gospels-acts-title.mp4",
+      "poster": "/assets/video/gospels-acts-title.jpg"
+    },
+    "letters-and-revelation": {
+      "video": "/assets/video/letters-revelation-title.mp4",
+      "poster": "/assets/video/letters-revelation-title.jpg"
+    }
+  },
+  "chapters": {}
+}
