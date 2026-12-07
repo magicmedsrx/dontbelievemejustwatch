@@ -176,6 +176,12 @@
       hidden: true,
       "aria-label": "Unmute " + label
     });
+    const fullscreenBtn = el("button", {
+      class: "fullscreen-btn",
+      type: "button",
+      text: "Full screen",
+      "aria-label": "Play full screen"
+    });
     const skip = el("button", {
       class: "skip",
       type: "button",
@@ -188,16 +194,73 @@
       "aria-label": label
     }, [
       video,
-      el("div", { class: "intro-actions" }, [unmute, skip]),
+      el("div", { class: "intro-actions" }, [unmute, fullscreenBtn, skip]),
       el("p", { class: "intro-hint", text: "Turn the phone sideways for a larger picture." })
     ]);
 
+    const landscapeQuery = window.matchMedia("(orientation: landscape) and (max-height: 600px)");
+    let sawLandscape = landscapeQuery.matches;
+
+    function isPhoneLandscape() {
+      return landscapeQuery.matches;
+    }
+
+    function enterNativeFullscreen() {
+      try {
+        if (typeof video.webkitEnterFullscreen === "function") {
+          video.webkitEnterFullscreen();
+          return;
+        }
+      } catch (error) {}
+      try {
+        if (typeof video.requestFullscreen === "function") {
+          const pending = video.requestFullscreen();
+          if (pending && typeof pending.catch === "function") pending.catch(function () {});
+        }
+      } catch (error) {}
+    }
+
+    function exitNativeFullscreen() {
+      try {
+        if (video.webkitDisplayingFullscreen && typeof video.webkitExitFullscreen === "function") {
+          video.webkitExitFullscreen();
+        }
+      } catch (error) {}
+      try {
+        if (document.fullscreenElement && document.exitFullscreen) {
+          const pending = document.exitFullscreen();
+          if (pending && typeof pending.catch === "function") pending.catch(function () {});
+        }
+      } catch (error) {}
+      try {
+        if (document.webkitFullscreenElement && document.webkitExitFullscreen) {
+          document.webkitExitFullscreen();
+        }
+      } catch (error) {}
+    }
+
+    function onOrientation() {
+      const landscape = isPhoneLandscape();
+      if (landscape && !sawLandscape) enterNativeFullscreen();
+      sawLandscape = landscape;
+    }
+
     let left = false;
+    function cleanupIntro() {
+      document.removeEventListener("keydown", onKey);
+      window.removeEventListener("orientationchange", onOrientation);
+      if (landscapeQuery.removeEventListener) landscapeQuery.removeEventListener("change", onOrientation);
+      else if (landscapeQuery.removeListener) landscapeQuery.removeListener(onOrientation);
+      if (screen.orientation && screen.orientation.removeEventListener) {
+        screen.orientation.removeEventListener("change", onOrientation);
+      }
+    }
     function goToContents() {
       if (left) return;
       left = true;
       video.pause();
-      document.removeEventListener("keydown", onKey);
+      exitNativeFullscreen();
+      cleanupIntro();
       window.location.assign(volumeHref(volume.id));
     }
     function onKey(event) {
@@ -205,7 +268,20 @@
     }
 
     skip.addEventListener("click", goToContents);
+    fullscreenBtn.addEventListener("click", function (event) {
+      event.stopPropagation();
+      enterNativeFullscreen();
+    });
+    video.addEventListener("click", function () {
+      if (isPhoneLandscape()) enterNativeFullscreen();
+    });
     video.addEventListener("ended", goToContents);
+    if (landscapeQuery.addEventListener) landscapeQuery.addEventListener("change", onOrientation);
+    else if (landscapeQuery.addListener) landscapeQuery.addListener(onOrientation);
+    window.addEventListener("orientationchange", onOrientation);
+    if (screen.orientation && screen.orientation.addEventListener) {
+      screen.orientation.addEventListener("change", onOrientation);
+    }
     unmute.addEventListener("click", function () {
       video.muted = false;
       unmute.hidden = true;

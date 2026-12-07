@@ -30,7 +30,7 @@ Every file in this repo must stay under Cloudflare Pages’ 25 MiB limit. Chapte
 
 Every volume’s home tile is its cover. The covers in `assets/covers/` are the companion’s volume fronts, named from `data/bible.json`. If a volume has no cover file, the page draws a title card instead.
 
-Leave `video` as `""` and tapping that volume opens its table of contents. With a video set, tapping the volume on the home page plays the title film, with sound and a Skip button, and then opens the contents when the film ends. The home page does not autoplay. Opening a volume address directly shows the contents with no title film.
+Leave `video` as `""` and tapping that volume opens its table of contents. With a video set, tapping the volume on the home page plays the title film, with sound and a Skip button, and then opens the contents when the film ends. On a sideways phone the film fills the screen. The home page does not autoplay. Opening a volume address directly shows the contents with no title film.
 
 ## Add a chapter film
 
