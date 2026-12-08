@@ -77,6 +77,62 @@
       "2": {
         "video": "https://archive.org/download/dbmjw-mark/mark-02.mp4",
         "poster": "https://archive.org/download/dbmjw-mark/mark-02-poster.jpg"
+      },
+      "3": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-03.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-03-poster.jpg"
+      },
+      "4": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-04.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-04-poster.jpg"
+      },
+      "5": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-05.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-05-poster.jpg"
+      },
+      "6": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-06.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-06-poster.jpg"
+      },
+      "7": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-07.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-07-poster.jpg"
+      },
+      "8": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-08.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-08-poster.jpg"
+      },
+      "9": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-09.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-09-poster.jpg"
+      },
+      "10": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-10.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-10-poster.jpg"
+      },
+      "11": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-11.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-11-poster.jpg"
+      },
+      "12": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-12.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-12-poster.jpg"
+      },
+      "13": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-13.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-13-poster.jpg"
+      },
+      "14": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-14.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-14-poster.jpg"
+      },
+      "15": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-15.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-15-poster.jpg"
+      },
+      "16": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-16.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-16-poster.jpg"
       }
     },
     "philemon": {
@@ -136,6 +192,40 @@
       "3": {
         "video": "https://archive.org/download/dbmjw-romans/romans-03.mp4",
         "poster": "https://archive.org/download/dbmjw-romans/romans-03-poster.jpg"
+      }
+    },
+    "john": {
+      "2": {
+        "video": "https://archive.org/download/dbmjw-john/john-02.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-02-poster.jpg"
+      },
+      "3": {
+        "video": "https://archive.org/download/dbmjw-john/john-03.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-03-poster.jpg"
+      },
+      "4": {
+        "video": "https://archive.org/download/dbmjw-john/john-04.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-04-poster.jpg"
+      },
+      "5": {
+        "video": "https://archive.org/download/dbmjw-john/john-05.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-05-poster.jpg"
+      },
+      "6": {
+        "video": "https://archive.org/download/dbmjw-john/john-06.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-06-poster.jpg"
+      },
+      "7": {
+        "video": "https://archive.org/download/dbmjw-john/john-07.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-07-poster.jpg"
+      },
+      "8": {
+        "video": "https://archive.org/download/dbmjw-john/john-08.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-08-poster.jpg"
+      },
+      "1": {
+        "video": "https://archive.org/download/dbmjw-john/john-01.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-01-poster.jpg"
       }
     }
   }
