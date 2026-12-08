@@ -26,5 +26,103 @@
       "poster": "/assets/video/letters-revelation-title.jpg"
     }
   },
-  "chapters": {}
+  "chapters": {
+    "genesis": {
+      "1": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-01.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-01-poster.jpg"
+      },
+      "2": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-02.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-02-poster.jpg"
+      },
+      "3": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-03.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-03-poster.jpg"
+      },
+      "4": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-04.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-04-poster.jpg"
+      }
+    },
+    "obadiah": {
+      "1": {
+        "video": "https://archive.org/download/dbmjw-obadiah/obadiah-01.mp4",
+        "poster": "https://archive.org/download/dbmjw-obadiah/obadiah-01-poster.jpg"
+      }
+    },
+    "jonah": {
+      "1": {
+        "video": "https://archive.org/download/dbmjw-jonah/jonah-01.mp4",
+        "poster": "https://archive.org/download/dbmjw-jonah/jonah-01-poster.jpg"
+      },
+      "2": {
+        "video": "https://archive.org/download/dbmjw-jonah/jonah-02.mp4",
+        "poster": "https://archive.org/download/dbmjw-jonah/jonah-02-poster.jpg"
+      },
+      "3": {
+        "video": "https://archive.org/download/dbmjw-jonah/jonah-03.mp4",
+        "poster": "https://archive.org/download/dbmjw-jonah/jonah-03-poster.jpg"
+      },
+      "4": {
+        "video": "https://archive.org/download/dbmjw-jonah/jonah-04.mp4",
+        "poster": "https://archive.org/download/dbmjw-jonah/jonah-04-poster.jpg"
+      }
+    },
+    "mark": {
+      "1": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-01.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-01-poster.jpg"
+      },
+      "2": {
+        "video": "https://archive.org/download/dbmjw-mark/mark-02.mp4",
+        "poster": "https://archive.org/download/dbmjw-mark/mark-02-poster.jpg"
+      }
+    },
+    "philemon": {
+      "1": {
+        "video": "https://archive.org/download/dbmjw-philemon/philemon-01.mp4",
+        "poster": "https://archive.org/download/dbmjw-philemon/philemon-01-poster.jpg"
+      }
+    },
+    "jude": {
+      "1": {
+        "video": "https://archive.org/download/dbmjw-jude/jude-01.mp4",
+        "poster": "https://archive.org/download/dbmjw-jude/jude-01-poster.jpg"
+      }
+    },
+    "joshua": {
+      "3": {
+        "video": "https://archive.org/download/dbmjw-joshua/joshua-03.mp4",
+        "poster": "https://archive.org/download/dbmjw-joshua/joshua-03-poster.jpg"
+      },
+      "4": {
+        "video": "https://archive.org/download/dbmjw-joshua/joshua-04.mp4",
+        "poster": "https://archive.org/download/dbmjw-joshua/joshua-04-poster.jpg"
+      }
+    },
+    "psalms": {
+      "23": {
+        "video": "https://archive.org/download/dbmjw-psalms/psalms-23.mp4",
+        "poster": "https://archive.org/download/dbmjw-psalms/psalms-23-poster.jpg"
+      }
+    },
+    "daniel": {
+      "6": {
+        "video": "https://archive.org/download/dbmjw-daniel/daniel-06.mp4",
+        "poster": "https://archive.org/download/dbmjw-daniel/daniel-06-poster.jpg"
+      }
+    },
+    "luke": {
+      "3": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-03.mp4"
+      }
+    },
+    "hebrews": {
+      "11": {
+        "video": "https://archive.org/download/dbmjw-hebrews/hebrews-11.mp4",
+        "poster": "https://archive.org/download/dbmjw-hebrews/hebrews-11-poster.jpg"
+      }
+    }
+  }
 }
