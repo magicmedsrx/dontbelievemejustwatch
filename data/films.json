@@ -199,6 +199,34 @@
       "43": {
         "video": "https://archive.org/download/dbmjw-genesis/genesis-43.mp4",
         "poster": "https://archive.org/download/dbmjw-genesis/genesis-43-poster.jpg"
+      },
+      "44": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-44.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-44-poster.jpg"
+      },
+      "45": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-45.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-45-poster.jpg"
+      },
+      "46": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-46.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-46-poster.jpg"
+      },
+      "47": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-47.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-47-poster.jpg"
+      },
+      "48": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-48.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-48-poster.jpg"
+      },
+      "49": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-49.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-49-poster.jpg"
+      },
+      "50": {
+        "video": "https://archive.org/download/dbmjw-genesis/genesis-50.mp4",
+        "poster": "https://archive.org/download/dbmjw-genesis/genesis-50-poster.jpg"
       }
     },
     "obadiah": {
@@ -568,6 +596,12 @@
       "22": {
         "video": "https://archive.org/download/dbmjw-revelation/revelation-22.mp4",
         "poster": "https://archive.org/download/dbmjw-revelation/revelation-22-poster.jpg"
+      }
+    },
+    "judges": {
+      "1": {
+        "video": "https://archive.org/download/dbmjw-judges/judges-01.mp4",
+        "poster": "https://archive.org/download/dbmjw-judges/judges-01-poster.jpg"
       }
     }
   }
