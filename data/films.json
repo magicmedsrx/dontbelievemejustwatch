@@ -6,8 +6,8 @@
       "poster": "/assets/video/law-title.jpg"
     },
     "history": {
-      "video": "",
-      "poster": ""
+      "video": "/assets/video/history-title.mp4",
+      "poster": "/assets/video/history-title.jpg"
     },
     "wisdom-and-poetry": {
       "video": "/assets/video/wisdom-poetry-title.mp4",
