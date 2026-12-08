@@ -192,6 +192,58 @@
       "3": {
         "video": "https://archive.org/download/dbmjw-romans/romans-03.mp4",
         "poster": "https://archive.org/download/dbmjw-romans/romans-03-poster.jpg"
+      },
+      "4": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-04.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-04-poster.jpg"
+      },
+      "5": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-05.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-05-poster.jpg"
+      },
+      "6": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-06.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-06-poster.jpg"
+      },
+      "7": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-07.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-07-poster.jpg"
+      },
+      "8": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-08.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-08-poster.jpg"
+      },
+      "9": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-09.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-09-poster.jpg"
+      },
+      "10": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-10.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-10-poster.jpg"
+      },
+      "11": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-11.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-11-poster.jpg"
+      },
+      "12": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-12.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-12-poster.jpg"
+      },
+      "13": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-13.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-13-poster.jpg"
+      },
+      "14": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-14.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-14-poster.jpg"
+      },
+      "15": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-15.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-15-poster.jpg"
+      },
+      "16": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-16.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-16-poster.jpg"
       }
     },
     "john": {
@@ -226,6 +278,38 @@
       "1": {
         "video": "https://archive.org/download/dbmjw-john/john-01.mp4",
         "poster": "https://archive.org/download/dbmjw-john/john-01-poster.jpg"
+      },
+      "9": {
+        "video": "https://archive.org/download/dbmjw-john/john-09.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-09-poster.jpg"
+      },
+      "10": {
+        "video": "https://archive.org/download/dbmjw-john/john-10.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-10-poster.jpg"
+      },
+      "11": {
+        "video": "https://archive.org/download/dbmjw-john/john-11.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-11-poster.jpg"
+      },
+      "12": {
+        "video": "https://archive.org/download/dbmjw-john/john-12.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-12-poster.jpg"
+      },
+      "13": {
+        "video": "https://archive.org/download/dbmjw-john/john-13.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-13-poster.jpg"
+      },
+      "14": {
+        "video": "https://archive.org/download/dbmjw-john/john-14.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-14-poster.jpg"
+      },
+      "15": {
+        "video": "https://archive.org/download/dbmjw-john/john-15.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-15-poster.jpg"
+      },
+      "16": {
+        "video": "https://archive.org/download/dbmjw-john/john-16.mp4",
+        "poster": "https://archive.org/download/dbmjw-john/john-16-poster.jpg"
       }
     }
   }
