@@ -348,6 +348,18 @@
       "4": {
         "video": "https://archive.org/download/dbmjw-revelation/revelation-04.mp4",
         "poster": "https://archive.org/download/dbmjw-revelation/revelation-04-poster.jpg"
+      },
+      "5": {
+        "video": "https://archive.org/download/dbmjw-revelation/revelation-05.mp4",
+        "poster": "https://archive.org/download/dbmjw-revelation/revelation-05-poster.jpg"
+      },
+      "7": {
+        "video": "https://archive.org/download/dbmjw-revelation/revelation-07.mp4",
+        "poster": "https://archive.org/download/dbmjw-revelation/revelation-07-poster.jpg"
+      },
+      "8": {
+        "video": "https://archive.org/download/dbmjw-revelation/revelation-08.mp4",
+        "poster": "https://archive.org/download/dbmjw-revelation/revelation-08-poster.jpg"
       }
     }
   }
