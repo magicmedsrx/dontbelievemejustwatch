@@ -354,8 +354,77 @@
       }
     },
     "luke": {
+      "1": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-01.mp4"
+      },
+      "2": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-02.mp4"
+      },
       "3": {
         "video": "https://archive.org/download/dbmjw-luke/luke-03.mp4"
+      },
+      "4": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-04.mp4"
+      },
+      "5": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-05.mp4"
+      },
+      "6": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-06.mp4"
+      },
+      "7": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-07.mp4"
+      },
+      "8": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-08.mp4"
+      },
+      "9": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-09.mp4"
+      },
+      "10": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-10.mp4"
+      },
+      "11": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-11.mp4"
+      },
+      "12": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-12.mp4"
+      },
+      "13": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-13.mp4"
+      },
+      "14": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-14.mp4"
+      },
+      "15": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-15.mp4"
+      },
+      "16": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-16.mp4"
+      },
+      "17": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-17.mp4"
+      },
+      "18": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-18.mp4"
+      },
+      "19": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-19.mp4"
+      },
+      "20": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-20.mp4"
+      },
+      "21": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-21.mp4"
+      },
+      "22": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-22.mp4"
+      },
+      "23": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-23.mp4"
+      },
+      "24": {
+        "video": "https://archive.org/download/dbmjw-luke/luke-24.mp4"
       }
     },
     "hebrews": {
