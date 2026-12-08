@@ -14,8 +14,8 @@
       "poster": "/assets/video/wisdom-poetry-title.jpg"
     },
     "the-prophets": {
-      "video": "",
-      "poster": ""
+      "video": "/assets/video/prophets-title.mp4",
+      "poster": "/assets/video/prophets-title.jpg"
     },
     "gospels-and-acts": {
       "video": "/assets/video/gospels-acts-title.mp4",
