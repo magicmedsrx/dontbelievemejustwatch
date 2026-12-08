@@ -123,6 +123,20 @@
         "video": "https://archive.org/download/dbmjw-hebrews/hebrews-11.mp4",
         "poster": "https://archive.org/download/dbmjw-hebrews/hebrews-11-poster.jpg"
       }
+    },
+    "romans": {
+      "1": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-01.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-01-poster.jpg"
+      },
+      "2": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-02.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-02-poster.jpg"
+      },
+      "3": {
+        "video": "https://archive.org/download/dbmjw-romans/romans-03.mp4",
+        "poster": "https://archive.org/download/dbmjw-romans/romans-03-poster.jpg"
+      }
     }
   }
 }
