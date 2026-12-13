@@ -671,6 +671,92 @@
         "poster": "https://archive.org/download/dbmjw-john/john-21-poster.jpg"
       }
     },
+    "acts": {
+      "1": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-01.mp4"
+      },
+      "2": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-02.mp4"
+      },
+      "3": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-03.mp4"
+      },
+      "4": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-04.mp4"
+      },
+      "5": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-05.mp4"
+      },
+      "6": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-06.mp4"
+      },
+      "7": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-07.mp4"
+      },
+      "8": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-08.mp4"
+      },
+      "9": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-09.mp4"
+      },
+      "10": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-10.mp4"
+      },
+      "11": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-11.mp4"
+      },
+      "12": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-12.mp4"
+      },
+      "13": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-13.mp4"
+      },
+      "14": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-14.mp4"
+      },
+      "15": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-15.mp4"
+      },
+      "16": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-16.mp4"
+      },
+      "17": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-17.mp4"
+      },
+      "18": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-18.mp4"
+      },
+      "19": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-19.mp4"
+      },
+      "20": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-20.mp4"
+      },
+      "21": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-21.mp4"
+      },
+      "22": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-22.mp4"
+      },
+      "23": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-23.mp4"
+      },
+      "24": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-24.mp4"
+      },
+      "25": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-25.mp4"
+      },
+      "26": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-26.mp4"
+      },
+      "27": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-27.mp4"
+      },
+      "28": {
+        "video": "https://archive.org/download/dbmjw-acts/acts-28.mp4"
+      }
+    },
     "revelation": {
       "1": {
         "video": "https://archive.org/download/dbmjw-revelation/revelation-01.mp4",
