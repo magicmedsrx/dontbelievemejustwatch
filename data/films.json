@@ -565,7 +565,7 @@
         "poster": "https://archive.org/download/dbmjw-romans/romans-11-poster.jpg"
       },
       "12": {
-        "video": "https://archive.org/download/dbmjw-romans/romans-12.mp4",
+        "video": "https://archive.org/download/dbmjw-romans/romans-12-v2.mp4",
         "poster": "https://archive.org/download/dbmjw-romans/romans-12-poster.jpg"
       },
       "13": {
@@ -1120,6 +1120,60 @@
       "48": {
         "video": "https://archive.org/download/dbmjw-ezekiel/ezekiel-48.mp4",
         "poster": "https://archive.org/download/dbmjw-ezekiel/ezekiel-48-poster.jpg"
+      }
+    },
+    "1-corinthians": {
+      "2": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-02.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-02-poster.jpg"
+      },
+      "3": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-03.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-03-poster.jpg"
+      },
+      "4": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-04.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-04-poster.jpg"
+      },
+      "5": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-05.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-05-poster.jpg"
+      },
+      "7": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-07.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-07-poster.jpg"
+      },
+      "8": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-08.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-08-poster.jpg"
+      },
+      "9": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-09.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-09-poster.jpg"
+      },
+      "10": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-10.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-10-poster.jpg"
+      },
+      "11": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-11.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-11-poster.jpg"
+      },
+      "12": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-12.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-12-poster.jpg"
+      },
+      "13": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-13.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-13-poster.jpg"
+      },
+      "15": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-15.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-15-poster.jpg"
+      },
+      "16": {
+        "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-16.mp4",
+        "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-16-poster.jpg"
       }
     }
   }
