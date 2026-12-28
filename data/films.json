@@ -61,15 +61,15 @@
         "poster": "https://archive.org/download/dbmjw-genesis/genesis-08-poster.jpg"
       },
       "9": {
-        "video": "https://archive.org/download/dbmjw-genesis/genesis-09.mp4",
+        "video": "https://archive.org/download/dbmjw-genesis-v4/genesis-09-v2.mp4",
         "poster": "https://archive.org/download/dbmjw-genesis/genesis-09-poster.jpg"
       },
       "10": {
-        "video": "https://archive.org/download/dbmjw-genesis/genesis-10.mp4",
+        "video": "https://archive.org/download/dbmjw-genesis-v4/genesis-10-v2.mp4",
         "poster": "https://archive.org/download/dbmjw-genesis/genesis-10-poster.jpg"
       },
       "11": {
-        "video": "https://archive.org/download/dbmjw-genesis/genesis-11.mp4",
+        "video": "https://archive.org/download/dbmjw-genesis-v4/genesis-11-v2.mp4",
         "poster": "https://archive.org/download/dbmjw-genesis/genesis-11-poster.jpg"
       },
       "12": {
@@ -754,7 +754,7 @@
         "video": "https://archive.org/download/dbmjw-acts-v9/acts-27-v3.mp4"
       },
       "28": {
-        "video": "https://archive.org/download/dbmjw-acts/acts-28.mp4"
+        "video": "https://archive.org/download/dbmjw-genesis-v4/acts-28-v2.mp4"
       }
     },
     "revelation": {
