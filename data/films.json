@@ -1178,6 +1178,12 @@
         "video": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-16.mp4",
         "poster": "https://archive.org/download/dbmjw-1-corinthians/1-corinthians-16-poster.jpg"
       }
+    },
+    "galatians": {
+      "6": {
+        "video": "https://archive.org/download/dbmjw-galatians/galatians-06.mp4",
+        "poster": "https://archive.org/download/dbmjw-galatians/galatians-06-poster.jpg"
+      }
     }
   }
 }
